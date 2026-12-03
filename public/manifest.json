@@ -1,0 +1,14 @@
+{
+  "name": "Gestión de gastos PWA",
+  "short_name": "Gastos",
+  "description": "Cartera digital personal que funciona sin conexión",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "icons": [
+  { "src": "/icons/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+  { "src": "/icons/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+]
+}
